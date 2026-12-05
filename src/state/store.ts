@@ -22,7 +22,7 @@ import { ExecResult, executePlan } from '../engine/executor';
 import { DemoBundle, CardPos, allDemos } from '../data/demos';
 import { SavedExercise, newExerciseId } from './db';
 
-export type RightTab = 'result' | 'data' | 'walk';
+export type RightTab = 'result' | 'data' | 'walk' | 'joinlab';
 
 export interface AppState {
   tables: BaseTable[];

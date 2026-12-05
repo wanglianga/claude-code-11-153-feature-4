@@ -32,6 +32,7 @@ import CardEditor from './ui/CardEditor';
 import DataPanel from './ui/DataPanel';
 import ResultPanel from './ui/ResultPanel';
 import Walkthrough from './ui/Walkthrough';
+import JoinLabPanel from './ui/joinlab/JoinLabPanel';
 import { fmtInt, fmtMs } from './ui/util';
 import { nullKeyDemo } from './data/demos';
 
@@ -274,6 +275,9 @@ function Shell() {
             <button className={state.rightTab === 'walk' ? 'active' : ''} onClick={() => actions.setRightTab('walk')}>
               课堂检查清单
             </button>
+            <button className={state.rightTab === 'joinlab' ? 'active' : ''} onClick={() => actions.setRightTab('joinlab')}>
+              内连接计划实验
+            </button>
           </div>
           <div className="center-body">
             {state.rightTab === 'result' && (
@@ -287,6 +291,7 @@ function Shell() {
               />
             )}
             {state.rightTab === 'walk' && <Walkthrough onDemo={(b) => actions.replaceBundle(b)} />}
+            {state.rightTab === 'joinlab' && <JoinLabPanel />}
           </div>
         </main>
 
